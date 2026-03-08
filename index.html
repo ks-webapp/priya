@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Priya MakeOver Salon | Bridal Makeup Artist in Ghaziabad</title>
+
+<meta name="description" content="Priya MakeOver Salon is a professional bridal makeup artist and beauty salon in Raj Nagar Extension Ghaziabad offering bridal makeup, party makeup, hairstyling and beauty services.">
+
+<meta name="keywords" content="Bridal makeup artist Ghaziabad, Makeup artist Raj Nagar Extension, Beauty salon Ghaziabad, Freelance makeup artist Ghaziabad">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+
+body{
+font-family:Poppins;
+background:#fff7f8;
+scroll-behavior:smooth;
+}
+
+h1,h2,h3{
+font-family:"Playfair Display";
+}
+
+.rose{
+color:#b76e79;
+}
+
+.bg-rose{
+background:#b76e79;
+}
+
+.glass{
+background:rgba(255,255,255,0.7);
+backdrop-filter:blur(12px);
+}
+
+/* fade animation */
+
+.fade{
+opacity:0;
+transform:translateY(40px);
+transition:1s;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+/* sparkles */
+
+.sparkle{
+position:absolute;
+width:6px;
+height:6px;
+background:white;
+border-radius:50%;
+opacity:0.8;
+animation:float 6s infinite linear;
+}
+
+@keyframes float{
+
+0%{transform:translateY(0);opacity:0;}
+50%{opacity:1;}
+100%{transform:translateY(-600px);opacity:0;}
+
+}
+
+</style>
+
+<!-- Local SEO Schema -->
+
+<script type="application/ld+json">
+
+{
+ "@context":"https://schema.org",
+ "@type":"BeautySalon",
+ "name":"Priya MakeOver Salon",
+ "telephone":"+917982288424",
+ "address":{
+ "@type":"PostalAddress",
+ "streetAddress":"Officer City C-002 Mahavir Tyagi Rd",
+ "addressLocality":"Ghaziabad",
+ "postalCode":"201017",
+ "addressCountry":"India"
+ },
+ "aggregateRating":{
+ "@type":"AggregateRating",
+ "ratingValue":"5",
+ "reviewCount":"54"
+ }
+}
+
+</script>
+
+</head>
+
+<body>
+
+
+<!-- NAVBAR -->
+
+<nav class="fixed top-0 w-full glass shadow z-50">
+
+<div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+
+<h1 class="text-xl font-bold rose">
+Priya MakeOver Salon
+</h1>
+
+<div class="hidden md:flex gap-6">
+
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+
+</div>
+
+</div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="relative min-h-screen flex items-center justify-center text-center text-white overflow-hidden">
+
+<div class="absolute inset-0">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" class="w-full h-full object-cover">
+
+</div>
+
+<div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/60 to-black/80"></div>
+
+<div class="sparkle" style="left:10%"></div>
+<div class="sparkle" style="left:30%;animation-delay:2s"></div>
+<div class="sparkle" style="left:50%;animation-delay:3s"></div>
+<div class="sparkle" style="left:70%;animation-delay:1s"></div>
+
+<div class="relative z-10 max-w-3xl px-6">
+
+<h1 class="text-4xl md:text-6xl font-bold mb-6">
+Glow with Confidence
+</h1>
+
+<p class="text-lg md:text-xl mb-8">
+Luxury Bridal Makeup, Party Makeup & Hairstyling in Raj Nagar Extension, Ghaziabad
+</p>
+
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+
+<a href="#booking" class="bg-rose text-white px-8 py-4 rounded-full hover:scale-105 transition">
+Book Appointment
+</a>
+
+<a href="tel:+917982288424" class="border border-white px-8 py-4 rounded-full hover:bg-white hover:text-black transition">
+Call Now
+</a>
+
+</div>
+
+<p class="mt-6">
+⭐ 5.0 Rating | 54 Happy Clients
+</p>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="py-20 max-w-4xl mx-auto text-center px-6 fade">
+
+<h2 class="text-4xl mb-6">About Priya</h2>
+
+<p class="text-gray-700 leading-relaxed">
+
+Priya MakeOver Salon is a trusted freelance beauty service based in Raj Nagar Extension, Ghaziabad. Specializing in bridal makeup, party makeup, and professional grooming services, Priya delivers elegant, flawless looks tailored to every client.
+
+With premium beauty products and attention to detail, every look is crafted to enhance natural beauty and confidence for weddings and special occasions.
+
+</p>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section id="services" class="py-20 bg-white fade">
+
+<h2 class="text-4xl text-center mb-12">
+Luxury Beauty Services
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+
+<div class="p-8 shadow-xl rounded-xl hover:scale-105 transition">
+<h3 class="rose text-xl mb-4">Hair Services</h3>
+<p>Haircut & Styling</p>
+<p>Hair Spa</p>
+<p>Hair Straightening</p>
+<p>Hair Coloring</p>
+</div>
+
+<div class="p-8 shadow-xl rounded-xl hover:scale-105 transition">
+<h3 class="rose text-xl mb-4">Makeup Services</h3>
+<p>Bridal Makeup</p>
+<p>Engagement Makeup</p>
+<p>Party Makeup</p>
+<p>HD Makeup</p>
+</div>
+
+<div class="p-8 shadow-xl rounded-xl hover:scale-105 transition">
+<h3 class="rose text-xl mb-4">Beauty Services</h3>
+<p>Facial Treatments</p>
+<p>Manicure & Pedicure</p>
+<p>Skin Care</p>
+<p>Threading & Grooming</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery" class="py-20 fade">
+
+<h2 class="text-4xl text-center mb-12">
+Beauty Gallery
+</h2>
+
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-6xl mx-auto px-6">
+
+<img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160" class="rounded-lg hover:scale-105 transition">
+
+<img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9" class="rounded-lg hover:scale-105 transition">
+
+<img src="https://images.unsplash.com/photo-1526047932273-341f2a7631f9" class="rounded-lg hover:scale-105 transition">
+
+<img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160" class="rounded-lg hover:scale-105 transition">
+
+</div>
+
+</section>
+
+
+<!-- REVIEWS -->
+
+<section class="py-20 text-center fade">
+
+<h2 class="text-4xl mb-6">Client Reviews</h2>
+
+<p class="mb-10">⭐ 5.0 Rating | 54 Reviews</p>
+
+<div class="max-w-xl mx-auto bg-white p-10 rounded-xl shadow">
+
+<p id="reviewText"></p>
+<p id="reviewName" class="rose mt-4 font-semibold"></p>
+
+</div>
+
+</section>
+
+
+<!-- BOOKING -->
+
+<section id="booking" class="py-20 bg-white fade">
+
+<h2 class="text-4xl text-center mb-10">
+Book Appointment
+</h2>
+
+<form class="max-w-xl mx-auto grid gap-4 px-6" onsubmit="submitForm(event)">
+
+<input required type="text" placeholder="Name" class="p-3 border rounded">
+
+<input required type="tel" placeholder="Phone Number" class="p-3 border rounded">
+
+<input type="text" placeholder="Service Required" class="p-3 border rounded">
+
+<input type="date" class="p-3 border rounded">
+
+<textarea placeholder="Message" class="p-3 border rounded"></textarea>
+
+<button class="bg-rose text-white p-3 rounded">
+Book Appointment
+</button>
+
+</form>
+
+<p id="success" class="text-center text-green-600 mt-4 hidden">
+Appointment request sent successfully!
+</p>
+
+</section>
+
+
+<!-- MAP -->
+
+<section class="py-20 text-center">
+
+<h2 class="text-4xl mb-8">Visit Us</h2>
+
+<iframe
+class="w-full max-w-4xl mx-auto h-80 rounded-xl"
+src="https://maps.google.com/maps?q=raj%20nagar%20extension%20ghaziabad&t=&z=13&ie=UTF8&iwloc=&output=embed">
+</iframe>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="py-20 text-center">
+
+<h2 class="text-4xl mb-8">Contact</h2>
+
+<p>📍 Officer City C-002 Raj Nagar Extension Ghaziabad</p>
+<p>📞 +91 79822 88424</p>
+<p>⏰ Open Daily from 10 AM</p>
+
+<a href="tel:+917982288424" class="inline-block mt-6 bg-rose text-white px-8 py-3 rounded-full">
+Call Now
+</a>
+
+</section>
+
+
+<footer class="text-center py-6 text-gray-500">
+
+© 2026 Priya MakeOver Salon
+
+</footer>
+
+
+<!-- Floating Buttons -->
+
+<a href="https://wa.me/917982288424"
+class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg">
+💬
+</a>
+
+<a href="#booking"
+class="fixed bottom-6 left-6 bg-rose text-white px-6 py-3 rounded-full shadow-lg">
+Book
+</a>
+
+
+<script>
+
+const reviews=[
+{name:"Sheetal Singh",text:"I felt so beautiful and confident. Everyone complimented my look."},
+{name:"Neha",text:"Affordable price with amazing service."},
+{name:"Deekshanshi Bhardwaaj",text:"Totally satisfied with haircut manicure and facial."}
+]
+
+let i=0
+
+function rotate(){
+
+document.getElementById("reviewText").innerText=reviews[i].text
+document.getElementById("reviewName").innerText=reviews[i].name
+
+i=(i+1)%reviews.length
+
+}
+
+setInterval(rotate,4000)
+rotate()
+
+function submitForm(e){
+e.preventDefault()
+document.getElementById("success").classList.remove("hidden")
+}
+
+const fades=document.querySelectorAll(".fade")
+
+window.addEventListener("scroll",()=>{
+
+fades.forEach(el=>{
+if(el.getBoundingClientRect().top < window.innerHeight-100){
+el.classList.add("show")
+}
+})
+
+})
+
+</script>
+
+</body>
+</html>
